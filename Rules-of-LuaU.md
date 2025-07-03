@@ -11,7 +11,7 @@ Lua(U) is sandboxed, so you cannot directly modify a user's machine, at least th
 
 Lua(U) does not have standard I/O libraries within Roblox. 
 
-All numbers in Lua(U) are double floating-precision numbers, and will always use 8 bytes.
+All numbers in Lua(U) are double-precision floating-point numbers, and will always use 8 bytes.
 
 Lua(U) does not natively support true multithreading with the exception of task spawning and coroutines.
 
