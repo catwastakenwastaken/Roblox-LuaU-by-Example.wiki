@@ -2,6 +2,7 @@ Lua(U) is a high-level language, meaning that .lua and .luau files cannot modify
 
 There are functions to collect garbage and search through the stack, but generally speaking, you cannot modify memory directly through Lua(U) like you would in a lower level language like C or C++.
 
+
 Because Lua(U) is not a low level language, there are also no pointers to memory addresses, although in variables such as functions and tables, they are passed as memory addresses (with the exception of calling functions).
 
 Lua(U) has a few restrictions on what you can do (this is specifically for Roblox):
