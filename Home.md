@@ -16,3 +16,5 @@ This project IS:
 - A general overview of all Roblox APIs
 
 This project is provided as-is for educational use only. We make no guarantees about accuracy, performance, or security. Use at your own risk. We are not affiliated with Roblox Corporation, and this project is not endorsed by them in any way.
+
+Any time Lua(U) is mentioned, the Wiki authors are referring to both Lua and LuaU. However, when only referring to Lua or LuaU, it is explicitly mentioned.
