@@ -2,7 +2,7 @@ In Lua(U), you can declare a variable a few different ways:
 
 - Locally -> Stored locally within the file, and cannot be accessed in other files
 
-- Globally -> Stored globally, and can be accessed in other files
+- Globally -> Stored globally, and can be accessed in other files (Lua)
 
 - In _G -> Stored in the _G table (global table), and can be accessed by any file using _G.VariableName
 
