@@ -7,16 +7,16 @@ Because Lua(U) is not a low level language, there are also no pointers to memory
 
 Lua(U) has a few restrictions on what you can do (this is specifically for Roblox):
 
-Lua(U) is sandboxed, so you cannot directly modify a user's machine, at least through the Roblox Client.
+- Lua(U) is sandboxed, so you cannot directly modify a user's machine, at least through the Roblox Client.
 
-Lua(U) does not have standard I/O libraries within Roblox. 
+- Lua(U) does not have standard I/O libraries within Roblox. 
 
-All numbers in Lua(U) are double-precision floating-point numbers, and will always use 8 bytes.
+- All numbers in Lua(U) are double-precision floating-point numbers, and will always use 8 bytes.
 
-Lua(U) does not natively support true multithreading with the exception of task spawning and coroutines.
+- Lua(U) does not natively support true multithreading with the exception of task spawning and coroutines.
 
-Lua(U) does not allow for direct calling of Windows APIs, external libraries, or other low-level APIs. Lua(U) in Roblox does allow requests to external API(s) through HttpService. 
+- Lua(U) does not allow for direct calling of Windows APIs, external libraries, or other low-level APIs. Lua(U) in Roblox does allow requests to external API(s) through HttpService. 
 
-Lua(U) does not allow for HTTP requests or opening of sockets from the Roblox Client. 
+- Lua(U) does not allow for HTTP requests or opening of sockets from the Roblox Client. 
 
-You can not require() a module from a WebAPI or external URL.
+- You can not require() a module from a WebAPI or external URL.
