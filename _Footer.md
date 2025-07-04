@@ -1,3 +1,1 @@
-see also:
-Arrays & Dictionaries
-Code Blocks, Scopes, and Variable Shadowing
+Do not use this Wiki as template code or as a means of cheating.
